@@ -2,6 +2,58 @@
   "entries": [
     {
       "type": "external_youtube_count_changed",
+      "timestamp": "2026-12-03T22:55:38.631555+00:00",
+      "title": "YouTube public video count: 113 -> 115",
+      "link": "https://www.youtube.com/channel/UCGKx5XhGuf09VERiw_QIemA",
+      "endpoint": "",
+      "diff": "- public: 113\n+ public: 115",
+      "detail": "YouTube public video count: 113 -> 115",
+      "author": 0,
+      "site": "HELLO GAMES YT",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_youtube_video_hidden",
+      "timestamp": "2026-12-03T22:55:38.631546+00:00",
+      "title": "Hidden upload: Stage Fright - Official Gameplay Trailer | PC Gaming Show: Most Wanted 2026",
+      "link": "https://www.youtube.com/watch?v=tH_iY2SU5Pg",
+      "endpoint": "",
+      "diff": "+ hidden upload: Stage Fright - Official Gameplay Trailer | PC Gaming Show: Most Wanted 2026",
+      "detail": "Hidden upload detected: Stage Fright - Official Gameplay Trailer | PC Gaming Show: Most Wanted 2026",
+      "author": 0,
+      "site": "HELLO GAMES YT",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_youtube_video_hidden",
+      "timestamp": "2026-12-03T22:55:38.631532+00:00",
+      "title": "Hidden upload: From Overcooked to Stage Fright: Ghost Town Games on Their New Co-op Adventure",
+      "link": "https://www.youtube.com/watch?v=gD_-x4niJyY",
+      "endpoint": "",
+      "diff": "+ hidden upload: From Overcooked to Stage Fright: Ghost Town Games on Their New Co-op Adventure",
+      "detail": "Hidden upload detected: From Overcooked to Stage Fright: Ghost Town Games on Their New Co-op Adventure",
+      "author": 0,
+      "site": "HELLO GAMES YT",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_youtube_count_changed",
+      "timestamp": "2026-12-03T22:55:38.631500+00:00",
+      "title": "YouTube upload total: 114 -> 116",
+      "link": "https://www.youtube.com/channel/UCGKx5XhGuf09VERiw_QIemA",
+      "endpoint": "",
+      "diff": "- total: 114\n+ total: 116",
+      "detail": "YouTube upload total: 114 -> 116",
+      "author": 0,
+      "site": "HELLO GAMES YT",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_youtube_count_changed",
       "timestamp": "2026-10-28T14:29:21.092808+00:00",
       "title": "YouTube public video count: 112 -> 113",
       "link": "https://www.youtube.com/channel/UCGKx5XhGuf09VERiw_QIemA",
@@ -1937,5 +1989,5 @@
       "site": "tower"
     }
   ],
-  "updated": "2026-10-28T14:29:21.092845+00:00"
+  "updated": "2026-12-03T22:55:38.631582+00:00"
 }
