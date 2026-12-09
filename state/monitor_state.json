@@ -29,7 +29,7 @@
           "type": ""
         }
       ],
-      "last_checked": "2026-12-09T22:46:50.736780+00:00",
+      "last_checked": "2026-12-09T22:56:02.162801+00:00",
       "last_modified": null,
       "total_pages": 1
     },
@@ -4559,7 +4559,7 @@
           "type": "comment"
         }
       ],
-      "last_checked": "2026-12-09T22:46:52.684227+00:00",
+      "last_checked": "2026-12-09T22:56:04.119635+00:00",
       "last_modified": null,
       "total_pages": 3
     },
@@ -7642,7 +7642,7 @@
           "type": "attachment"
         }
       ],
-      "last_checked": "2026-12-09T22:46:53.891142+00:00",
+      "last_checked": "2026-12-09T22:56:05.409062+00:00",
       "last_modified": null,
       "total_pages": 2
     },
@@ -7696,7 +7696,7 @@
           "type": "wp_navigation"
         }
       ],
-      "last_checked": "2026-12-09T22:46:51.577638+00:00",
+      "last_checked": "2026-12-09T22:56:02.971733+00:00",
       "last_modified": null,
       "total_pages": 1
     },
@@ -7715,7 +7715,7 @@
       ],
       "_pending_removed": [],
       "etag": null,
-      "hash": "7d15b8267a7881f861938aa24c89e2e3",
+      "hash": "34ca6da9dbf317aef5011470f1f2bebd",
       "items": [
         {
           "author": 279180096,
@@ -8186,7 +8186,7 @@
         {
           "author": 279180095,
           "categories": [],
-          "content_hash": "3f53a1932d93aa5144351e7e83920574",
+          "content_hash": "7dc0aaf8547615d7fa8a195754a594bc",
           "date_gmt": "2026-08-21T08:55:48",
           "id": 7454,
           "link": "https://project-skyscraper.com/",
@@ -8202,7 +8202,7 @@
           "type": "page"
         }
       ],
-      "last_checked": "2026-12-09T22:46:53.404284+00:00",
+      "last_checked": "2026-12-09T22:56:04.677882+00:00",
       "last_modified": null,
       "total_pages": 1
     },
@@ -18807,7 +18807,7 @@
           "type": "post"
         }
       ],
-      "last_checked": "2026-12-09T22:47:01.873185+00:00",
+      "last_checked": "2026-12-09T22:56:15.298241+00:00",
       "last_modified": null,
       "total_pages": 6
     },
@@ -28005,7 +28005,7 @@
           "type": "post"
         }
       ],
-      "last_checked": "2026-12-09T22:46:56.318777+00:00",
+      "last_checked": "2026-12-09T22:56:08.285716+00:00",
       "last_modified": null,
       "total_pages": 6
     },
@@ -28167,7 +28167,7 @@
           "type": ""
         }
       ],
-      "last_checked": "2026-12-09T22:46:50.772524+00:00",
+      "last_checked": "2026-12-09T22:56:02.297186+00:00",
       "last_modified": null,
       "total_pages": 1
     },
@@ -28219,14 +28219,14 @@
           "type": ""
         }
       ],
-      "last_checked": "2026-12-09T22:46:50.725540+00:00",
+      "last_checked": "2026-12-09T22:56:02.202720+00:00",
       "last_modified": null,
       "total_pages": 1
     },
     "/wp-json/wp/v2/widgets": {}
   },
   "external": {
-    "_wp_pages_last_check": "2026-12-09T22:37:30.439819+00:00",
+    "_wp_pages_last_check": "2026-12-09T22:55:57.716073+00:00",
     "freeimage.host": {
       "dns": {
         "A": [
@@ -28264,10 +28264,10 @@
           "C3q5NYF",
           "CFCOYml"
         ],
-        "last_checked": "2026-12-09T22:46:49.762640+00:00",
+        "last_checked": "2026-12-09T22:56:01.072380+00:00",
         "last_modified": null
       },
-      "last_checked": "2026-12-09T22:46:49.762651+00:00",
+      "last_checked": "2026-12-09T22:56:01.072389+00:00",
       "sitemap": {
         "urls": {}
       }
@@ -33410,7 +33410,7 @@
               "type": "database_entry"
             }
           ],
-          "last_checked": "2026-12-09T22:46:49.682378+00:00"
+          "last_checked": "2026-12-09T22:56:00.965083+00:00"
         },
         "/wp-json/wp/v2/media": {
           "_pending_removed": [],
@@ -34106,14 +34106,14 @@
           "v=spf1 include:_spf.wpcloud.com ~all"
         ]
       },
-      "last_checked": "2026-12-09T22:47:11.253500+00:00",
+      "last_checked": "2026-12-09T22:56:27.370209+00:00",
       "notified_sigs": {
         "0befc94e336bcb6d89f4cd1778169a4cd59c23d7abbe93828e76b04954235036": "2026-09-30T18:52:47.126920+00:00",
         "13f11e2189cea87c15ccf6a2a866d4ff": "2026-09-30T18:20:29.269744+00:00",
         "2f2012534c8a20744706b2ae0a511759b6c393e0f88b03363dcbe0a066d9977e": "2026-09-30T17:41:18.557971+00:00"
       },
       "pages": {
-        "_rr_offset": 0,
+        "_rr_offset": 5,
         "https://recalldreams.dev/": {
           "_content_hash": "6f8d4dd2559eaf1ec2712f15b680204f420567ddb92b5fef3ce895d54db7bdca",
           "_notified_at": "2026-08-19T22:31:40.510069+00:00",
@@ -34226,7 +34226,7 @@
           "_stripped_hash": "29fe8ca15869f7a8fada42c5cff27e99fbb55a5fa100204be992d33643b06e22",
           "etag": null,
           "hash": "e88b189a00a30a9acb6e6a03500c5447",
-          "last_checked": "2026-12-09T20:40:09.679942+00:00",
+          "last_checked": "2026-12-09T22:55:57.435980+00:00",
           "last_modified": null
         },
         "https://recalldreams.dev/home/buy-me-a-tea/": {
@@ -34271,9 +34271,9 @@
           ],
           "_stripped_hash": "3c88a11f2af8d0ede019e89d0f21dd535e16a29cc1ea52e7132e540086c7135e",
           "etag": null,
-          "hash": "cbe893d874916056b5fad0d4a4d42772",
-          "last_checked": "2026-12-09T21:38:09.768646+00:00",
-          "last_modified": null
+          "hash": "e0961d9b89be0d9d8726717341410cfb",
+          "last_checked": "2026-12-09T22:55:57.585055+00:00",
+          "last_modified": "Wed, 09 Dec 2026 21:15:02 GMT"
         },
         "https://recalldreams.dev/home/contact-me/": {
           "_content_hash": "b107491f28c378bfc1c681e0c78f6a90e28e0855f2a297e86209a347e7620159",
@@ -34318,9 +34318,9 @@
           ],
           "_stripped_hash": "033499947e6a42dd5da6a16dcdbf36edf356742f80479ec74094c655a75417a2",
           "etag": null,
-          "hash": "7877acca9435c1eeadb5ccfbec3109f6",
-          "last_checked": "2026-12-09T22:13:25.903644+00:00",
-          "last_modified": "Wed, 09 Dec 2026 21:15:02 GMT"
+          "hash": "0f2b4da59c0ed6a61e5679f13a2eca03",
+          "last_checked": "2026-12-09T22:55:57.644200+00:00",
+          "last_modified": "Wed, 09 Dec 2026 22:13:26 GMT"
         },
         "https://recalldreams.dev/home/discover-more/": {
           "_content_hash": "033ce84a8627ebaa1fdca42540e84d3a523427419d4277cedf8a193d3fa92d2b",
@@ -34412,9 +34412,9 @@
           ],
           "_stripped_hash": "fd8f5d1f97e707383740a25fcb6742c9b3f80c87d69f65f95faa0c948ab14a4e",
           "etag": null,
-          "hash": "918e34ee64d2da10fbb96536cdf4cd75",
-          "last_checked": "2026-12-09T22:37:30.239078+00:00",
-          "last_modified": "Wed, 09 Dec 2026 21:38:10 GMT"
+          "hash": "c3a1f51906c2b67520c77b5697547930",
+          "last_checked": "2026-12-09T22:55:57.716066+00:00",
+          "last_modified": null
         },
         "https://recalldreams.dev/home/schrodingers-instagram/": {
           "_content_hash": "6ebba1e0c6d0db60434d8c9f0a042448a1d9e991dfdb9b9f3b4ef31ee10fd81b",
@@ -34456,9 +34456,9 @@
           ],
           "_stripped_hash": "4217e15fa5d6f4c3ec0c81efefebd36d92c90388053c07904c3e3d29b1189be8",
           "etag": null,
-          "hash": "62e9266df7f278a6d13667dd55d78017",
-          "last_checked": "2026-12-09T21:15:01.459123+00:00",
-          "last_modified": null
+          "hash": "e48bdac0b4f50cb1859eaaead5541a37",
+          "last_checked": "2026-12-09T22:55:57.472385+00:00",
+          "last_modified": "Wed, 09 Dec 2026 21:15:02 GMT"
         },
         "https://recalldreams.dev/landing-page/terminal/": {
           "_content_hash": "a9fcc972cca6c276965bc16d94ecf5129f7b0741d98ba5e29c9e41f46e6ca996",
@@ -34501,8 +34501,8 @@
         }
       },
       "probe": {
-        "last_probed": "2026-12-09T22:47:11.253271+00:00",
-        "position": 643,
+        "last_probed": "2026-12-09T22:56:27.370011+00:00",
+        "position": 673,
         "recently_published": {},
         "unpublished": {
           "pages": [
@@ -34892,7 +34892,7 @@
           "v=spf1 include:servers.mcsv.net ?all"
         ]
       },
-      "last_checked": "2026-12-09T22:47:06.617184+00:00",
+      "last_checked": "2026-12-09T22:56:22.589827+00:00",
       "pages": {
         "https://wakingtitan.com/": {
           "etag": null,
@@ -38394,7 +38394,7 @@
     "https://project-skyscraper.com/counting/": {
       "etag": null,
       "hash": "f557657b74edd67c69f5cad1e93d69f3",
-      "last_checked": "2026-12-09T22:47:02.232076+00:00",
+      "last_checked": "2026-12-09T22:56:15.749443+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/dd85ac69ae24/": {
@@ -38424,19 +38424,19 @@
     "https://project-skyscraper.com/neural-network-status/": {
       "etag": null,
       "hash": "28b8e7a5188cada8feb09e96d76afa34",
-      "last_checked": "2026-12-09T22:47:02.196621+00:00",
+      "last_checked": "2026-12-09T22:56:15.751431+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/no-mans-sky_20260729122721/": {
       "etag": null,
-      "hash": "39e28e3f640b708255e7e44f4749ead0",
-      "last_checked": "2026-12-09T12:55:10.541861+00:00",
+      "hash": "9ac56d7aff1cd634061e6e75f1c4b9c2",
+      "last_checked": "2026-12-09T22:56:15.380542+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/no-mans-sky_20260731014108/": {
       "etag": null,
-      "hash": "28c194b4a5aea267eb4a86c8613eb181",
-      "last_checked": "2026-12-09T12:55:10.969532+00:00",
+      "hash": "b454a246e0ea884014d03cfc80323a3b",
+      "last_checked": "2026-12-09T22:56:15.725809+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/no-mans-sky_20260801082937/": {
@@ -38675,9 +38675,9 @@
     },
     "https://project-skyscraper.com/window-10009/": {
       "etag": null,
-      "hash": "1ae66867cb7ae495ce720a808693d3f3",
-      "last_checked": "2026-12-09T12:55:11.010096+00:00",
-      "last_modified": "Mon, 07 Dec 2026 01:48:46 GMT"
+      "hash": "95f68d3fa51d40a017016886edcd5668",
+      "last_checked": "2026-12-09T22:56:15.821926+00:00",
+      "last_modified": null
     },
     "https://project-skyscraper.com/window-109/": {
       "etag": null,
@@ -38795,8 +38795,8 @@
     },
     "https://project-skyscraper.com/window-178093/": {
       "etag": null,
-      "hash": "13ab32e93153a7f25bdbb6d02c19cd49",
-      "last_checked": "2026-12-09T12:55:10.794966+00:00",
+      "hash": "1afa626a64408ea399dbe7ed3441f6ff",
+      "last_checked": "2026-12-09T22:56:15.554021+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-18181/": {
@@ -38903,8 +38903,8 @@
     },
     "https://project-skyscraper.com/window-23/": {
       "etag": null,
-      "hash": "a7a9e4b5c9fbc2d0c082b86f12f8701e",
-      "last_checked": "2026-12-09T12:55:11.044614+00:00",
+      "hash": "014295d2e13c694d0c28fb9ea8c4b36a",
+      "last_checked": "2026-12-09T22:56:15.823450+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-2311/": {
@@ -38939,14 +38939,14 @@
     },
     "https://project-skyscraper.com/window-2609/": {
       "etag": null,
-      "hash": "0796e82a9c57e73eaaf2696f0da75f69",
-      "last_checked": "2026-12-09T12:55:11.044754+00:00",
+      "hash": "0b267e0ff8c158746159cf4f4a2365f6",
+      "last_checked": "2026-12-09T22:56:15.810917+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-2789/": {
       "etag": null,
-      "hash": "0daa047391c9a9f53aa6f8e2cb1f2d66",
-      "last_checked": "2026-12-09T12:55:11.102968+00:00",
+      "hash": "f49b6f4534f097f3a2905aa4ef0d0486",
+      "last_checked": "2026-12-09T22:56:15.875267+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-29/": {
@@ -39005,8 +39005,8 @@
     },
     "https://project-skyscraper.com/window-373/": {
       "etag": null,
-      "hash": "72f182f2c672fca26a0a817a6bd6d6f7",
-      "last_checked": "2026-12-09T12:55:10.969815+00:00",
+      "hash": "b31ebb1909692a7516f95cd9a1c57050",
+      "last_checked": "2026-12-09T22:56:15.769469+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-37861/": {
@@ -39065,8 +39065,8 @@
     },
     "https://project-skyscraper.com/window-4219/": {
       "etag": null,
-      "hash": "8bae7a2dab1ab6535db74d5f8dbab2c8",
-      "last_checked": "2026-12-09T12:55:10.935674+00:00",
+      "hash": "92eb2912c06d900b4bf5f586f9311672",
+      "last_checked": "2026-12-09T22:56:15.685319+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-439/": {
@@ -39077,8 +39077,8 @@
     },
     "https://project-skyscraper.com/window-457/": {
       "etag": null,
-      "hash": "0225a54ab06654a2506182b5cb3857f7",
-      "last_checked": "2026-12-09T12:55:10.593032+00:00",
+      "hash": "e5ba6543ee56d12a7accf5f32d475f92",
+      "last_checked": "2026-12-09T22:56:15.425239+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-521/": {
@@ -39095,8 +39095,8 @@
     },
     "https://project-skyscraper.com/window-5303/": {
       "etag": null,
-      "hash": "2809c6842c2e0ee388d2a702af9078d6",
-      "last_checked": "2026-12-09T12:55:10.843697+00:00",
+      "hash": "ef7bbb66d7b7ca1c81f3b5132c6ee03c",
+      "last_checked": "2026-12-09T22:56:15.594469+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-541/": {
@@ -39209,8 +39209,8 @@
     },
     "https://project-skyscraper.com/window-71/": {
       "etag": null,
-      "hash": "12a021fc55041c8b29a6d8b98249cc56",
-      "last_checked": "2026-12-09T12:55:11.074022+00:00",
+      "hash": "a1c91ad33cd863b33254dd646658cda5",
+      "last_checked": "2026-12-09T22:56:15.875032+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-7129/": {
@@ -39221,8 +39221,8 @@
     },
     "https://project-skyscraper.com/window-71837/": {
       "etag": null,
-      "hash": "6370dcced4ca634a8265d138cc8346c6",
-      "last_checked": "2026-12-09T12:55:10.695194+00:00",
+      "hash": "4434e69128e72fe63043d6666ee9a1ae",
+      "last_checked": "2026-12-09T22:56:15.514953+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-7211/": {
@@ -39341,8 +39341,8 @@
     },
     "https://project-skyscraper.com/window-947/": {
       "etag": null,
-      "hash": "dd0650234dcc59ed59610d63751c90d5",
-      "last_checked": "2026-12-09T12:55:10.894807+00:00",
+      "hash": "9df80ff40411f623305f90bcd081da2c",
+      "last_checked": "2026-12-09T22:56:15.634947+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/window-9551/": {
@@ -39353,14 +39353,14 @@
     },
     "https://project-skyscraper.com/window-971/": {
       "etag": null,
-      "hash": "1537c36781bb57feb6138d9e4145cc95",
-      "last_checked": "2026-12-09T12:55:10.644344+00:00",
+      "hash": "5e988fc3efa3d20517d21a9ff71698aa",
+      "last_checked": "2026-12-09T22:56:15.474435+00:00",
       "last_modified": null
     }
   },
   "probe": {
-    "last_probed": "2026-12-09T22:47:06.616620+00:00",
-    "position": 8099,
+    "last_probed": "2026-12-09T22:56:22.589498+00:00",
+    "position": 8129,
     "recently_published": {},
     "unpublished": {
       "pages": [
@@ -39410,12 +39410,12 @@
     }
   },
   "sitemap": {
-    "_page_check_offset": 621,
+    "_page_check_offset": 636,
     "_pending_removed": null,
     "etag": null,
     "hash": null,
-    "last_checked": "2026-12-09T22:46:45.681875+00:00",
-    "last_modified": "Wed, 09 Dec 2026 22:13:25 GMT",
+    "last_checked": "2026-12-09T22:55:56.413708+00:00",
+    "last_modified": null,
     "urls": {
       "https://project-skyscraper.com/": {
         "lastmod": "2026-08-21T08:55:49Z",
@@ -42184,12 +42184,12 @@
     "_recalldreams_last_mirror": 1791255335.4603958,
     "_warmup": 0,
     "_youtube_counts_last": 1796856409.877439,
-    "_youtube_playlist_last": 1796856409.786816,
-    "_youtube_rss_last": 1796856409.7670355,
+    "_youtube_playlist_last": 1796856961.3230042,
+    "_youtube_rss_last": 1796856961.0752246,
     "first_run": "2026-06-06T08:13:07.380580+00:00",
-    "last_run": "2026-12-09T22:46:45.541422+00:00",
-    "total_changes_detected": 86496,
-    "total_checks": 475737
+    "last_run": "2026-12-09T22:55:56.197867+00:00",
+    "total_changes_detected": 86497,
+    "total_checks": 475738
   },
   "version": 3,
   "youtube": {
@@ -42199,14 +42199,14 @@
         "last_updated": "2026-12-09T22:46:50.085048+00:00",
         "public_count": 115
       },
-      "last_checked": "2026-12-09T22:46:50.085058+00:00",
+      "last_checked": "2026-12-09T22:56:01.464434+00:00",
       "playlist": {
         "hidden_videos": {},
-        "last_updated": "2026-12-09T22:46:49.877428+00:00",
+        "last_updated": "2026-12-09T22:56:01.464416+00:00",
         "total_count": 116
       },
       "rss": {
-        "last_updated": "2026-12-09T22:46:49.786806+00:00",
+        "last_updated": "2026-12-09T22:56:01.322997+00:00",
         "left_public": {
           "2lG2DTjP-_M": {
             "left_at": "2026-10-12T14:26:13.620511+00:00",
