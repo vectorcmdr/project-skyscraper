@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "type": "external_content_changed",
+      "timestamp": "2026-12-10T17:55:24.452831+00:00",
+      "title": "Content changed: https://recalldreams.dev/home/newsletter/",
+      "link": "https://recalldreams.dev/home/newsletter/",
+      "endpoint": "",
+      "diff": "--- \n+++ \n@@ -16,5 +16,5 @@\n </div>\n <h1>\n-<a href=https://recalldreams.dev>\n+<a href=https://recalldreams.dev/>\n RecallDreams\n </a>",
+      "detail": "Content changed: https://recalldreams.dev/home/newsletter/",
+      "author": 0,
+      "site": "recalldreams",
+      "id": null,
+      "game_date": ""
+    },
+    {
       "type": "api_items_added",
       "timestamp": "2026-12-06T18:26:39.013975+00:00",
       "title": "",
@@ -25650,5 +25663,5 @@
       "game_date": ""
     }
   ],
-  "updated": "2026-12-06T18:26:39.018345+00:00"
+  "updated": "2026-12-10T17:55:24.457523+00:00"
 }
