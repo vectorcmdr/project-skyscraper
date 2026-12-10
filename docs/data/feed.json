@@ -2,6 +2,19 @@
   "entries": [
     {
       "type": "external_content_changed",
+      "timestamp": "2026-12-10T19:13:08.971260+00:00",
+      "title": "Content changed: https://recalldreams.dev/home/buy-me-a-tea/",
+      "link": "https://recalldreams.dev/home/buy-me-a-tea/",
+      "endpoint": "",
+      "diff": "--- \n+++ \n@@ -16,5 +16,5 @@\n </div>\n <h1>\n-<a href=https://recalldreams.dev>\n+<a href=https://recalldreams.dev/>\n RecallDreams\n </a>",
+      "detail": "Content changed: https://recalldreams.dev/home/buy-me-a-tea/",
+      "author": 0,
+      "site": "recalldreams",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_content_changed",
       "timestamp": "2026-12-10T18:33:31.199274+00:00",
       "title": "Content changed: https://recalldreams.dev/home/contact-me/",
       "link": "https://recalldreams.dev/home/contact-me/",
@@ -25689,5 +25702,5 @@
       "game_date": ""
     }
   ],
-  "updated": "2026-12-10T18:33:31.202666+00:00"
+  "updated": "2026-12-10T19:13:08.973901+00:00"
 }
