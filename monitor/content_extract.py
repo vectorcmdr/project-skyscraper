@@ -13,6 +13,7 @@ identical signatures; any real content change produces a different one.
 import difflib
 import html as html_mod
 import re
+import urllib.parse
 
 _DOCTYPE_RE = re.compile(r"<!DOCTYPE[^>]*>", re.IGNORECASE)
 _HEAD_RE = re.compile(r"<head[^>]*>.*?</head>", re.DOTALL | re.IGNORECASE)
@@ -41,6 +42,42 @@ _PLUGIN_ASSET_LINK_RE = re.compile(
 )
 _TAG_RE = re.compile(r"<(/)?([a-zA-Z][a-zA-Z0-9]*)((?:\s+[^<>]*?)?)(/?)>")
 _WS_RE = re.compile(r"\s+")
+
+# URL-bearing attributes are canonicalised before they enter the signature.
+# WordPress rewrites its own links to the canonical site URL, so a platform
+# setting or theme update can flip every page's logo/nav link from
+# "https://recalldreams.dev" to "https://recalldreams.dev/" without a word of
+# visible content changing. Both forms address the same resource: compare them
+# equal and a canonicalisation wave can never look like a content edit.
+_URL_ATTRS = frozenset({"href", "src", "poster"})
+_DEFAULT_PORTS = {"http": ":80", "https": ":443"}
+
+
+def _normalise_url(value: str) -> str:
+    """Canonicalise an absolute URL for signature comparison.
+
+    Lowercases scheme and authority, drops a default port, and removes the
+    trailing slash of a bare origin (scheme://host/ -> scheme://host). Paths,
+    queries and fragments are left untouched; relative and non-network values
+    (mailto:, data:, #anchor) pass through unchanged.
+    """
+    if "://" not in value:
+        return value
+    try:
+        parts = urllib.parse.urlsplit(value)
+    except ValueError:
+        return value
+    if not parts.scheme or not parts.netloc:
+        return value
+    scheme = parts.scheme.lower()
+    netloc = parts.netloc.lower()
+    default_port = _DEFAULT_PORTS.get(scheme)
+    if default_port and netloc.endswith(default_port):
+        netloc = netloc[: -len(default_port)]
+    path = parts.path
+    if path == "/" and not parts.query and not parts.fragment:
+        path = ""
+    return urllib.parse.urlunsplit((scheme, netloc, path, parts.query, parts.fragment))
 
 
 def _clean_text(chunk: str) -> str:
@@ -97,6 +134,8 @@ def extract_content_signature(html_text: str) -> str:
                     # stripped/added by plugin updates, never content.
                     continue
                 val = html_mod.unescape(am.group(2).strip("\"'"))
+                if attr_name in _URL_ATTRS:
+                    val = _normalise_url(val)
                 kept.append(f"{attr_name}={val}")
             attr_str = (" " + " ".join(kept)) if kept else ""
             out.append(f"<{name}{attr_str}{'/' if self_close else ''}>")
