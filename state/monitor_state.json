@@ -28226,7 +28226,7 @@
     "/wp-json/wp/v2/widgets": {}
   },
   "external": {
-    "_wp_pages_last_check": "2026-12-18T07:54:14.808392+00:00",
+    "_wp_pages_last_check": "2026-12-18T08:12:05.186746+00:00",
     "freeimage.host": {
       "dns": {
         "A": [
@@ -28264,10 +28264,10 @@
           "C3q5NYF",
           "CFCOYml"
         ],
-        "last_checked": "2026-12-18T07:54:19.050605+00:00",
+        "last_checked": "2026-12-18T08:12:10.765358+00:00",
         "last_modified": null
       },
-      "last_checked": "2026-12-18T07:54:19.050612+00:00",
+      "last_checked": "2026-12-18T08:12:10.765377+00:00",
       "sitemap": {
         "urls": {}
       }
@@ -33410,7 +33410,7 @@
               "type": "database_entry"
             }
           ],
-          "last_checked": "2026-12-18T07:54:18.950366+00:00"
+          "last_checked": "2026-12-18T08:12:10.476128+00:00"
         },
         "/wp-json/wp/v2/media": {
           "_pending_removed": [],
@@ -34106,7 +34106,7 @@
           "v=spf1 include:_spf.wpcloud.com ~all"
         ]
       },
-      "last_checked": "2026-12-18T07:54:53.898302+00:00",
+      "last_checked": "2026-12-18T08:12:21.866195+00:00",
       "notified_sigs": {
         "0a9dd6cefec38402abebe04871dcdd7f010602ed1d2766e8a85adefe146a4bef": "2026-12-10T19:57:17.835180+00:00",
         "30570fe610e146b87ddef4f8f7b2d4038313e202f8af9bb50a211b6314b2a48d": "2026-12-11T01:42:46.522645+00:00",
@@ -34117,7 +34117,7 @@
         "e3a6f915cdc9af5264f46e88c6b6616f78ea3b31a9b078c820ea6d2fa7482529": "2026-12-10T18:32:43.320353+00:00"
       },
       "pages": {
-        "_rr_offset": 8,
+        "_rr_offset": 4,
         "https://recalldreams.dev/": {
           "_content_hash": "6f8d4dd2559eaf1ec2712f15b680204f420567ddb92b5fef3ce895d54db7bdca",
           "_notified_at": "2026-08-19T22:31:40.510069+00:00",
@@ -34192,9 +34192,9 @@
           ],
           "_stripped_hash": "04a92c637d314fa08b5aafaee7db1e69713c3cc19314b146fa469d6c0e242cd4",
           "etag": null,
-          "hash": "e0887918bf84ed5fe763c637daee75cf",
-          "last_checked": "2026-12-18T07:37:24.455300+00:00",
-          "last_modified": null
+          "hash": "b6ffdf0f240a95bde96598a7c479accf",
+          "last_checked": "2026-12-18T08:12:05.186730+00:00",
+          "last_modified": "Fri, 18 Dec 2026 05:53:49 GMT"
         },
         "https://recalldreams.dev/home/": {
           "_content_hash": "de23f2f0e3a06909e90f16f9dbab2eb7b04f1681247bafa76453539eddcbd79b",
@@ -34505,8 +34505,8 @@
         }
       },
       "probe": {
-        "last_probed": "2026-12-18T07:54:53.898128+00:00",
-        "position": 733,
+        "last_probed": "2026-12-18T08:12:21.865968+00:00",
+        "position": 763,
         "recently_published": {},
         "unpublished": {
           "pages": [
@@ -34896,7 +34896,7 @@
           "v=spf1 include:servers.mcsv.net ?all"
         ]
       },
-      "last_checked": "2026-12-18T07:54:49.051383+00:00",
+      "last_checked": "2026-12-18T08:12:16.979401+00:00",
       "pages": {
         "https://wakingtitan.com/": {
           "etag": null,
@@ -38398,7 +38398,7 @@
     "https://project-skyscraper.com/counting/": {
       "etag": null,
       "hash": "4e1797a277b265b56bc0707a0ef702b2",
-      "last_checked": "2026-12-18T07:54:34.583808+00:00",
+      "last_checked": "2026-12-18T08:12:04.400082+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/dd85ac69ae24/": {
@@ -38428,7 +38428,7 @@
     "https://project-skyscraper.com/neural-network-status/": {
       "etag": null,
       "hash": "2a13032e447a494b608f76b408c7c116",
-      "last_checked": "2026-12-18T07:54:34.658958+00:00",
+      "last_checked": "2026-12-18T08:12:04.979127+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/no-mans-sky_20260729122721/": {
@@ -39363,8 +39363,8 @@
     }
   },
   "probe": {
-    "last_probed": "2026-12-18T07:54:49.051142+00:00",
-    "position": 7889,
+    "last_probed": "2026-12-18T08:12:16.978975+00:00",
+    "position": 7919,
     "recently_published": {},
     "unpublished": {
       "pages": [
@@ -39414,12 +39414,12 @@
     }
   },
   "sitemap": {
-    "_page_check_offset": 366,
+    "_page_check_offset": 381,
     "_pending_removed": null,
     "etag": null,
     "hash": null,
-    "last_checked": "2026-12-18T07:54:13.615696+00:00",
-    "last_modified": "Fri, 18 Dec 2026 07:09:48 GMT",
+    "last_checked": "2026-12-18T08:12:03.839870+00:00",
+    "last_modified": null,
     "urls": {
       "https://project-skyscraper.com/": {
         "lastmod": "2026-08-21T08:55:49Z",
@@ -42188,12 +42188,12 @@
     "_recalldreams_last_mirror": 1791255335.4603958,
     "_warmup": 0,
     "_youtube_counts_last": 1797579953.0537302,
-    "_youtube_playlist_last": 1797580459.135397,
-    "_youtube_rss_last": 1797580459.053407,
+    "_youtube_playlist_last": 1797581530.799329,
+    "_youtube_rss_last": 1797581530.769251,
     "first_run": "2026-06-06T08:13:07.380580+00:00",
-    "last_run": "2026-12-18T07:54:13.428216+00:00",
+    "last_run": "2026-12-18T08:12:03.349985+00:00",
     "total_changes_detected": 87325,
-    "total_checks": 476640
+    "total_checks": 476641
   },
   "version": 3,
   "youtube": {
@@ -42203,14 +42203,14 @@
         "last_updated": "2026-12-18T07:45:53.223116+00:00",
         "public_count": 115
       },
-      "last_checked": "2026-12-18T07:54:19.218315+00:00",
+      "last_checked": "2026-12-18T08:12:10.924609+00:00",
       "playlist": {
         "hidden_videos": {},
-        "last_updated": "2026-12-18T07:54:19.218306+00:00",
+        "last_updated": "2026-12-18T08:12:10.924588+00:00",
         "total_count": 116
       },
       "rss": {
-        "last_updated": "2026-12-18T07:45:52.957055+00:00",
+        "last_updated": "2026-12-18T08:12:10.799316+00:00",
         "left_public": {
           "2lG2DTjP-_M": {
             "left_at": "2026-10-12T14:26:13.620511+00:00",
