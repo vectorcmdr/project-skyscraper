@@ -28264,10 +28264,10 @@
           "C3q5NYF",
           "CFCOYml"
         ],
-        "last_checked": "2026-12-18T04:36:53.437457+00:00",
+        "last_checked": "2026-12-18T04:45:51.121782+00:00",
         "last_modified": null
       },
-      "last_checked": "2026-12-18T04:36:53.437471+00:00",
+      "last_checked": "2026-12-18T04:45:51.121803+00:00",
       "sitemap": {
         "urls": {}
       }
@@ -33410,7 +33410,7 @@
               "type": "database_entry"
             }
           ],
-          "last_checked": "2026-12-18T04:36:53.269472+00:00"
+          "last_checked": "2026-12-18T04:45:50.958472+00:00"
         },
         "/wp-json/wp/v2/media": {
           "_pending_removed": [],
@@ -34106,7 +34106,7 @@
           "v=spf1 include:_spf.wpcloud.com ~all"
         ]
       },
-      "last_checked": "2026-12-18T04:37:04.184878+00:00",
+      "last_checked": "2026-12-18T04:46:01.826017+00:00",
       "notified_sigs": {
         "0a9dd6cefec38402abebe04871dcdd7f010602ed1d2766e8a85adefe146a4bef": "2026-12-10T19:57:17.835180+00:00",
         "30570fe610e146b87ddef4f8f7b2d4038313e202f8af9bb50a211b6314b2a48d": "2026-12-11T01:42:46.522645+00:00",
@@ -34505,8 +34505,8 @@
         }
       },
       "probe": {
-        "last_probed": "2026-12-18T04:37:04.184644+00:00",
-        "position": 523,
+        "last_probed": "2026-12-18T04:46:01.825745+00:00",
+        "position": 553,
         "recently_published": {},
         "unpublished": {
           "pages": [
@@ -34896,7 +34896,7 @@
           "v=spf1 include:servers.mcsv.net ?all"
         ]
       },
-      "last_checked": "2026-12-18T04:36:59.182378+00:00",
+      "last_checked": "2026-12-18T04:45:56.768743+00:00",
       "pages": {
         "https://wakingtitan.com/": {
           "etag": null,
@@ -38398,7 +38398,7 @@
     "https://project-skyscraper.com/counting/": {
       "etag": null,
       "hash": "4e1797a277b265b56bc0707a0ef702b2",
-      "last_checked": "2026-12-18T04:36:49.184589+00:00",
+      "last_checked": "2026-12-18T04:45:47.375271+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/dd85ac69ae24/": {
@@ -38428,7 +38428,7 @@
     "https://project-skyscraper.com/neural-network-status/": {
       "etag": null,
       "hash": "2a13032e447a494b608f76b408c7c116",
-      "last_checked": "2026-12-18T04:36:48.710683+00:00",
+      "last_checked": "2026-12-18T04:45:46.954980+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/no-mans-sky_20260729122721/": {
@@ -39363,8 +39363,8 @@
     }
   },
   "probe": {
-    "last_probed": "2026-12-18T04:36:59.181986+00:00",
-    "position": 7979,
+    "last_probed": "2026-12-18T04:45:56.768342+00:00",
+    "position": 8009,
     "recently_published": {},
     "unpublished": {
       "pages": [
@@ -39414,11 +39414,11 @@
     }
   },
   "sitemap": {
-    "_page_check_offset": 111,
+    "_page_check_offset": 126,
     "_pending_removed": null,
     "etag": null,
     "hash": null,
-    "last_checked": "2026-12-18T04:36:48.123295+00:00",
+    "last_checked": "2026-12-18T04:45:46.574661+00:00",
     "last_modified": null,
     "urls": {
       "https://project-skyscraper.com/": {
@@ -42187,30 +42187,30 @@
     "_noise_version": 17,
     "_recalldreams_last_mirror": 1791255335.4603958,
     "_warmup": 0,
-    "_youtube_counts_last": 1797567049.6488585,
-    "_youtube_playlist_last": 1797568613.4949625,
-    "_youtube_rss_last": 1797568613.4407263,
+    "_youtube_counts_last": 1797569151.328513,
+    "_youtube_playlist_last": 1797569151.1947026,
+    "_youtube_rss_last": 1797569151.1252444,
     "first_run": "2026-06-06T08:13:07.380580+00:00",
-    "last_run": "2026-12-18T04:36:47.759009+00:00",
+    "last_run": "2026-12-18T04:45:46.266123+00:00",
     "total_changes_detected": 87311,
-    "total_checks": 476623
+    "total_checks": 476624
   },
   "version": 3,
   "youtube": {
     "hellogames": {
       "counts": {
         "last_mismatch": 1,
-        "last_updated": "2026-12-18T04:10:49.930273+00:00",
+        "last_updated": "2026-12-18T04:45:51.621558+00:00",
         "public_count": 115
       },
-      "last_checked": "2026-12-18T04:36:53.659967+00:00",
+      "last_checked": "2026-12-18T04:45:51.621582+00:00",
       "playlist": {
         "hidden_videos": {},
-        "last_updated": "2026-12-18T04:36:53.659947+00:00",
+        "last_updated": "2026-12-18T04:45:51.328489+00:00",
         "total_count": 116
       },
       "rss": {
-        "last_updated": "2026-12-18T04:36:53.494952+00:00",
+        "last_updated": "2026-12-18T04:45:51.194691+00:00",
         "left_public": {
           "2lG2DTjP-_M": {
             "left_at": "2026-10-12T14:26:13.620511+00:00",
