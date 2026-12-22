@@ -2,12 +2,18 @@
 
 Reduces any HTML page to a "content signature" containing only what a
 human sees and interacts with: visible text, structural tags, and
-semantic attributes (href/src/alt/title/srcset/poster/value/placeholder/
+semantic attributes (href/src/alt/title/poster/value/placeholder/
 aria-label). Everything else -- head, doctype, scripts, styles, comments,
 svg, classes, ids, data-* attributes -- is infrastructure and is discarded
 by construction rather than by pattern. Two renders that differ only in
 infrastructure (CSS compilations, tokens, nonces, cache variants) produce
 identical signatures; any real content change produces a different one.
+
+srcset is deliberately not semantic: WordPress/Jetpack generates it from
+the src attachment (responsive ?w= / ?resize= variants of the same upload)
+and adds it per render, so it carries no content identity the src does not
+already carry. Tracking it turned a WP.com responsive-image rollout into
+six false "External Content Changed" alerts (2026-12-22).
 """
 
 import difflib
@@ -24,11 +30,11 @@ _SVG_RE = re.compile(r"<svg[^>]*>.*?</svg>", re.DOTALL | re.IGNORECASE)
 _COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 
 _SEMANTIC_ATTRS = (
-    "href", "src", "alt", "title", "srcset", "poster",
+    "href", "src", "alt", "title", "poster",
     "value", "placeholder", "aria-label",
 )
 _ATTR_RE = re.compile(
-    r"\b(href|src|alt|title|srcset|poster|value|placeholder|aria-label)"
+    r"\b(href|src|alt|title|poster|value|placeholder|aria-label)"
     r"\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)",
     re.IGNORECASE,
 )
