@@ -846,10 +846,22 @@ def _external_probe_unpublished(hostname: str, site_url: str, site_state: dict, 
         probe_pos = max_id + 1
     chunk_end = min(probe_pos + PROBE_CHUNK_SIZE - 1, probe_ceiling)
 
+    challenge_abort = False
+    completed_through = probe_pos - 1
     for pid in range(probe_pos, chunk_end + 1):
+        challenged = False
         for ep_template in ["/wp-json/wp/v2/posts/{id}", "/wp-json/wp/v2/pages/{id}"]:
             url = f"{site_url.rstrip('/')}{ep_template.replace('{id}', str(pid))}"
             result = head_url(url)
+            if result.status == 403 and not _is_rest_json(result):
+                # WP.com edge bot challenge ("Checking your browser...",
+                # text/html 403): an anti-abuse response to the probe burst,
+                # not unpublished content. Stop the chunk and leave the
+                # position on this ID so it is retried on the next pass.
+                log(f"  {hostname}: probe challenge (HTTP 403, non-JSON) at #{pid} -- aborting chunk", "WARN")
+                challenge_abort = True
+                challenged = True
+                break
             if result.status in (401, 403):
                 ep_name = "posts" if "/posts/" in url else "pages"
                 seen_set = seen_posts if ep_name == "posts" else seen_pages
@@ -898,7 +910,12 @@ def _external_probe_unpublished(hostname: str, site_url: str, site_state: dict, 
                     "endpoint": ep_name,
                 }
                 log(f"  {hostname}: Newly published {ep_name} #{pid}", "DEEP")
-        jitter(0.08, 0.1)
+        if challenged:
+            break
+        completed_through = pid
+        # Slow enough (~2.5-3 req/s) to stay under WP.com's bot-challenge
+        # threshold; the old 0.08-0.18s beat tripped it after ~49 requests.
+        jitter(0.30, 0.15)
 
     # Clean up recently_published entries older than 2 hours
     recently = probe_state.get("recently_published", {})
@@ -908,11 +925,24 @@ def _external_probe_unpublished(hostname: str, site_url: str, site_state: dict, 
     for k in stale:
         del recently[k]
 
-    probe_state["position"] = chunk_end + 1
+    if challenge_abort:
+        probe_state["position"] = completed_through + 1
+        log(f"  {hostname}: Probe aborted by challenge; checked {probe_pos}-{completed_through}, resuming at {completed_through + 1}", "DEEP")
+    else:
+        probe_state["position"] = chunk_end + 1
+        log(f"  {hostname}: Probe checked IDs {probe_pos}-{chunk_end}", "DEEP")
     probe_state["last_probed"] = datetime.now(timezone.utc).isoformat()
-    log(f"  {hostname}: Probe checked IDs {probe_pos}-{chunk_end}", "DEEP")
 
     return changes
+
+
+def _is_rest_json(result) -> bool:
+    """True when an HTTP error response carries a JSON (REST API) body type."""
+    headers = getattr(result, "headers", None) or {}
+    for key, value in headers.items():
+        if str(key).lower() == "content-type":
+            return "json" in str(value).lower()
+    return False
 
 
 def _entry_id(entry):

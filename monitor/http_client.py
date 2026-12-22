@@ -160,6 +160,7 @@ def head_url(url: str, timeout: int = HEAD_TIMEOUT) -> FetchResult:
         if e.code == 429:
             retry_after = int(e.headers.get("Retry-After", 60))
             _mark_rate_limited(retry_after)
-        return FetchResult(url=url, status=e.code, error=str(e))
+        return FetchResult(url=url, status=e.code, error=str(e),
+                           headers=dict(e.headers.items()))
     except Exception as e:
         return FetchResult(url=url, status=0, error=str(e))
