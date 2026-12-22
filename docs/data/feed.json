@@ -2,6 +2,32 @@
   "entries": [
     {
       "type": "external_content_changed",
+      "timestamp": "2026-12-22T08:55:31.184321+00:00",
+      "title": "Content changed: https://recalldreams.dev/home/discover-more/",
+      "link": "https://recalldreams.dev/home/discover-more/",
+      "endpoint": "",
+      "diff": "--- \n+++ \n@@ -12,5 +12,5 @@\n <div>\n <a href=https://recalldreams.dev>\n-<img src=https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?fit=512%2C512&ssl=1 alt=RecallDreams title=reacalldreams_logo/>\n+<img src=https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?fit=512%2C512&ssl=1 alt=RecallDreams srcset=https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?w=512&ssl=1 512w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=150%2C150&ssl=1 150w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=300%2C300&ssl=1 300w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=400%2C400&ssl=1 400w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=200%2C200&ssl=1 200w title=reacalldreams_logo/>\n </a>\n </div>",
+      "detail": "Content changed: https://recalldreams.dev/home/discover-more/",
+      "author": 0,
+      "site": "recalldreams",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_content_changed",
+      "timestamp": "2026-12-22T08:55:31.184287+00:00",
+      "title": "Content changed: https://recalldreams.dev/home/newsletter/",
+      "link": "https://recalldreams.dev/home/newsletter/",
+      "endpoint": "",
+      "diff": "--- \n+++ \n@@ -12,5 +12,5 @@\n <div>\n <a href=https://recalldreams.dev>\n-<img src=https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?fit=512%2C512&ssl=1 alt=RecallDreams title=reacalldreams_logo/>\n+<img src=https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?fit=512%2C512&ssl=1 alt=RecallDreams srcset=https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?w=512&ssl=1 512w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=150%2C150&ssl=1 150w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=300%2C300&ssl=1 300w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=400%2C400&ssl=1 400w, https://i0.wp.com/recalldreams.dev/wp-content/uploads/2026/06/reacalldreams_logo.png?resize=200%2C200&ssl=1 200w title=reacalldreams_logo/>\n </a>\n </div>",
+      "detail": "Content changed: https://recalldreams.dev/home/newsletter/",
+      "author": 0,
+      "site": "recalldreams",
+      "id": null,
+      "game_date": ""
+    },
+    {
+      "type": "external_content_changed",
       "timestamp": "2026-12-22T08:38:11.120449+00:00",
       "title": "Content changed: https://recalldreams.dev/do-you-know-me-well/",
       "link": "https://recalldreams.dev/do-you-know-me-well/",
@@ -25715,5 +25741,5 @@
       "game_date": ""
     }
   ],
-  "updated": "2026-12-22T08:38:11.124862+00:00"
+  "updated": "2026-12-22T08:55:31.186786+00:00"
 }
