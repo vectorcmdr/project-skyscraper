@@ -28226,7 +28226,7 @@
     "/wp-json/wp/v2/widgets": {}
   },
   "external": {
-    "_wp_pages_last_check": "2026-12-25T08:26:46.966681+00:00",
+    "_wp_pages_last_check": "2026-12-25T08:41:00.409673+00:00",
     "freeimage.host": {
       "dns": {
         "A": [
@@ -28264,10 +28264,10 @@
           "abiabawg",
           "Yuyj2Kze"
         ],
-        "last_checked": "2026-12-25T08:26:50.897516+00:00",
+        "last_checked": "2026-12-25T08:41:03.584905+00:00",
         "last_modified": null
       },
-      "last_checked": "2026-12-25T08:26:50.897539+00:00",
+      "last_checked": "2026-12-25T08:41:03.584921+00:00",
       "sitemap": {
         "urls": {}
       }
@@ -33410,7 +33410,7 @@
               "type": "database_entry"
             }
           ],
-          "last_checked": "2026-12-25T08:26:50.740369+00:00"
+          "last_checked": "2026-12-25T08:41:03.488365+00:00"
         },
         "/wp-json/wp/v2/media": {
           "_pending_removed": [],
@@ -34106,7 +34106,7 @@
           "v=spf1 include:_spf.wpcloud.com ~all"
         ]
       },
-      "last_checked": "2026-12-25T08:27:33.308800+00:00",
+      "last_checked": "2026-12-25T08:41:21.633645+00:00",
       "notified_sigs": {
         "1ca7b49c97f6f6a4b23147b5ebfc1c6c49515a40f1043b0088006627f44b9689": "2026-12-22T08:37:43.950902+00:00",
         "33682128d44ea12a35a3aee4a7609b39d2bd70aacf55ddf3f1e6ad083b7b9f4b": "2026-12-22T08:54:59.905654+00:00",
@@ -34116,7 +34116,7 @@
         "964f30f26311612450be81d32e40964ba0ab125231cc1dd48c58141accbe20dd": "2026-12-22T08:54:59.823133+00:00"
       },
       "pages": {
-        "_rr_offset": 0,
+        "_rr_offset": 5,
         "https://recalldreams.dev/": {
           "_content_hash": "6f8d4dd2559eaf1ec2712f15b680204f420567ddb92b5fef3ce895d54db7bdca",
           "_notified_at": "2026-12-22T08:12:38.430270+00:00",
@@ -34229,7 +34229,7 @@
           "_stripped_hash": "29fe8ca15869f7a8fada42c5cff27e99fbb55a5fa100204be992d33643b06e22",
           "etag": null,
           "hash": "9ff100b24e0782eb45901ce4d11c6b26",
-          "last_checked": "2026-12-25T06:16:18.984546+00:00",
+          "last_checked": "2026-12-25T08:41:00.167709+00:00",
           "last_modified": null
         },
         "https://recalldreams.dev/home/buy-me-a-tea/": {
@@ -34274,9 +34274,9 @@
           ],
           "_stripped_hash": "3c88a11f2af8d0ede019e89d0f21dd535e16a29cc1ea52e7132e540086c7135e",
           "etag": null,
-          "hash": "cef97257082f8ecc563acb208e0baf6a",
-          "last_checked": "2026-12-25T07:25:15.982153+00:00",
-          "last_modified": "Fri, 25 Dec 2026 06:46:45 GMT"
+          "hash": "21a139dfa88d96128f909fa4bebb6ad3",
+          "last_checked": "2026-12-25T08:41:00.270418+00:00",
+          "last_modified": null
         },
         "https://recalldreams.dev/home/contact-me/": {
           "_content_hash": "b721ecd854cd4d6fbe6e698bf34da758852b99e1ca73ce42bd1732795a89ae59",
@@ -34321,9 +34321,9 @@
           ],
           "_stripped_hash": "033499947e6a42dd5da6a16dcdbf36edf356742f80479ec74094c655a75417a2",
           "etag": null,
-          "hash": "3b887b79e3038b760a4a75324b32ccb0",
-          "last_checked": "2026-12-25T07:53:47.563350+00:00",
-          "last_modified": "Fri, 25 Dec 2026 07:25:16 GMT"
+          "hash": "d7b82033b16901cc353419b4da02d4e1",
+          "last_checked": "2026-12-25T08:41:00.351157+00:00",
+          "last_modified": "Fri, 25 Dec 2026 06:16:20 GMT"
         },
         "https://recalldreams.dev/home/discover-more/": {
           "_content_hash": "06d8566773e069bb8f8a9bdf69eba61e5690342ed67ddd1d73823d7423242a71",
@@ -34415,9 +34415,9 @@
           ],
           "_stripped_hash": "fd8f5d1f97e707383740a25fcb6742c9b3f80c87d69f65f95faa0c948ab14a4e",
           "etag": null,
-          "hash": "be16689c786334a5d3c59cf07596bc6c",
-          "last_checked": "2026-12-25T08:26:46.583276+00:00",
-          "last_modified": "Fri, 25 Dec 2026 07:53:48 GMT"
+          "hash": "ac63298a1b5b8ae45d0fa007d6fa417c",
+          "last_checked": "2026-12-25T08:41:00.409661+00:00",
+          "last_modified": null
         },
         "https://recalldreams.dev/home/schrodingers-instagram/": {
           "_content_hash": "0623881778c2083378e9658bdf59e6ba055d0bf42111c85e09522402cecc1e1b",
@@ -34459,9 +34459,9 @@
           ],
           "_stripped_hash": "4217e15fa5d6f4c3ec0c81efefebd36d92c90388053c07904c3e3d29b1189be8",
           "etag": null,
-          "hash": "92a3c3d6666ea131b41ad3c73bdc1182",
-          "last_checked": "2026-12-25T06:46:45.030415+00:00",
-          "last_modified": "Thu, 24 Dec 2026 07:24:49 GMT"
+          "hash": "43a88048c4bd434e284670144a14085c",
+          "last_checked": "2026-12-25T08:41:00.211816+00:00",
+          "last_modified": null
         },
         "https://recalldreams.dev/landing-page/terminal/": {
           "_content_hash": "a9fcc972cca6c276965bc16d94ecf5129f7b0741d98ba5e29c9e41f46e6ca996",
@@ -34504,8 +34504,8 @@
         }
       },
       "probe": {
-        "last_probed": "2026-12-25T08:27:33.308777+00:00",
-        "position": 613,
+        "last_probed": "2026-12-25T08:41:21.633625+00:00",
+        "position": 643,
         "recently_published": {},
         "unpublished": {
           "pages": [
@@ -34895,7 +34895,7 @@
           "v=spf1 include:servers.mcsv.net ?all"
         ]
       },
-      "last_checked": "2026-12-25T08:27:12.209294+00:00",
+      "last_checked": "2026-12-25T08:41:09.484583+00:00",
       "pages": {
         "https://wakingtitan.com/": {
           "etag": null,
@@ -38397,7 +38397,7 @@
     "https://project-skyscraper.com/counting/": {
       "etag": null,
       "hash": "b361321237ac18c5d462e2658b57a990",
-      "last_checked": "2026-12-25T08:27:04.736682+00:00",
+      "last_checked": "2026-12-25T08:40:59.720319+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/dd85ac69ae24/": {
@@ -38427,7 +38427,7 @@
     "https://project-skyscraper.com/neural-network-status/": {
       "etag": null,
       "hash": "c8007d1201358a4770257f18bb6570f9",
-      "last_checked": "2026-12-25T08:27:04.822703+00:00",
+      "last_checked": "2026-12-25T08:41:00.079102+00:00",
       "last_modified": null
     },
     "https://project-skyscraper.com/no-mans-sky_20260729122721/": {
@@ -39362,8 +39362,8 @@
     }
   },
   "probe": {
-    "last_probed": "2026-12-25T08:27:11.784898+00:00",
-    "position": 7949,
+    "last_probed": "2026-12-25T08:41:09.484106+00:00",
+    "position": 7979,
     "recently_published": {},
     "unpublished": {
       "pages": [
@@ -39413,12 +39413,12 @@
     }
   },
   "sitemap": {
-    "_page_check_offset": 96,
+    "_page_check_offset": 111,
     "_pending_removed": null,
     "etag": null,
     "hash": null,
-    "last_checked": "2026-12-25T08:26:45.414820+00:00",
-    "last_modified": "Fri, 25 Dec 2026 08:12:05 GMT",
+    "last_checked": "2026-12-25T08:40:59.287606+00:00",
+    "last_modified": null,
     "urls": {
       "https://project-skyscraper.com/": {
         "lastmod": "2026-08-21T08:55:49Z",
@@ -42187,12 +42187,12 @@
     "_recalldreams_last_mirror": 1791255335.4603958,
     "_warmup": 0,
     "_youtube_counts_last": 1798187211.1648102,
-    "_youtube_playlist_last": 1798187211.0474486,
-    "_youtube_rss_last": 1798187210.901405,
+    "_youtube_playlist_last": 1798188063.6737149,
+    "_youtube_rss_last": 1798188063.5887492,
     "first_run": "2026-06-06T08:13:07.380580+00:00",
-    "last_run": "2026-12-25T08:26:45.133150+00:00",
+    "last_run": "2026-12-25T08:40:59.054990+00:00",
     "total_changes_detected": 88147,
-    "total_checks": 477542
+    "total_checks": 477543
   },
   "version": 3,
   "youtube": {
@@ -42202,14 +42202,14 @@
         "last_updated": "2026-12-25T08:26:51.360018+00:00",
         "public_count": 115
       },
-      "last_checked": "2026-12-25T08:26:51.360041+00:00",
+      "last_checked": "2026-12-25T08:41:03.758252+00:00",
       "playlist": {
         "hidden_videos": {},
-        "last_updated": "2026-12-25T08:26:51.164784+00:00",
+        "last_updated": "2026-12-25T08:41:03.758233+00:00",
         "total_count": 116
       },
       "rss": {
-        "last_updated": "2026-12-25T08:26:51.047434+00:00",
+        "last_updated": "2026-12-25T08:41:03.673703+00:00",
         "left_public": {
           "2lG2DTjP-_M": {
             "left_at": "2026-10-12T14:26:13.620511+00:00",
